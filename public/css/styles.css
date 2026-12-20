@@ -1,0 +1,289 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #080d1b;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #111a30;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #70baff;
+}
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.welcome {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.welcome h2 {
+    font-size: 36px;
+}
+
+.apod-section,
+.learn-section {
+    background-color: #111a30;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.apod-section h2,
+.learn-section h2 {
+    text-align: center;
+}
+
+#apod-container,
+#search-results,
+#favorites-container {
+    text-align: center;
+}
+
+.apod-image {
+    display: block;
+    max-width: 100%;
+    max-height: 650px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.apod-date {
+    color: #aab8d0;
+}
+
+.apod-description {
+    line-height: 1.7;
+    text-align: left;
+}
+
+.apod-copyright {
+    color: #aab8d0;
+    font-size: 14px;
+}
+
+.favorite-button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2878c7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.favorite-button:hover {
+    background-color: #4399e8;
+}
+
+.favorite-button:disabled {
+    background-color: #42658a;
+    cursor: not-allowed;
+}
+
+#favorite-message {
+    color: #70baff;
+    margin-top: 10px;
+}
+
+.favorite-card {
+    background-color: #1b2945;
+    padding: 25px;
+    margin: 15px 5px 45px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.favorite-card h3 {
+    color: #70baff;
+}
+
+.favorite-card .apod-image {
+    max-width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+}
+
+.delete-button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    background-color: #a83232;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background-color: #d14343;
+}
+
+.chart-description {
+    color: #aab8d0;
+    text-align: center;
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: 350px;
+    margin: 25px auto 10px;
+}
+
+.favorites-swiper {
+    width: 100%;
+    padding: 15px 5px 55px;
+}
+
+.favorites-swiper .swiper-slide {
+    height: auto;
+}
+
+.favorites-swiper .swiper-button-next,
+.favorites-swiper .swiper-button-prev {
+    color: #70baff;
+}
+
+.favorites-swiper .swiper-pagination-bullet {
+    background-color: #70baff;
+}
+
+#search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+#search-date {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+#search-form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2878c7;
+    color: white;
+    cursor: pointer;
+}
+
+#search-form button:hover {
+    background-color: #4399e8;
+}
+
+.learn-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.learn-card {
+    background-color: #1b2945;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.learn-card h3 {
+    color: #70baff;
+}
+
+.learn-card p {
+    line-height: 1.7;
+    color: #d0d8e8;
+}
+
+.learn-section a {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 12px 22px;
+    background-color: #2878c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.learn-section a:hover {
+    background-color: #4399e8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #111a30;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 4px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .welcome h2 {
+        font-size: 28px;
+    }
+
+    .learn-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .apod-section,
+    .learn-section {
+        padding: 20px;
+    }
+
+    .chart-container {
+        height: 280px;
+    }
+}

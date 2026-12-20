@@ -1,0 +1,67 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Explorer | Favorites</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    >
+</head>
+<body>
+
+    <header>
+        <h1>NASA Explorer</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="search.html">Search</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="learn.html">Learn</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Your Favorite Space Pictures</h2>
+            <p>View and manage the Astronomy Pictures you have saved.</p>
+        </section>
+
+        <section class="apod-section">
+            <h2>Your Saved Pictures by Year</h2>
+
+            <p class="chart-description">
+                See how your saved astronomy pictures are distributed
+                across different years.
+            </p>
+
+            <div class="chart-container">
+                <canvas id="favorites-chart"></canvas>
+            </div>
+        </section>
+
+        <section class="apod-section">
+            <h2>Saved Favorites</h2>
+
+            <div id="favorites-container">
+                <p>Loading your favorites...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>NASA Explorer | Powered by NASA</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/favorites.js"></script>
+
+</body>
+</html>
