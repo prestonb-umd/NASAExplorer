@@ -1,4 +1,6 @@
+
 const express = require("express");
+const path = require("path");
 require("dotenv").config();
 
 const { createClient } = require("@supabase/supabase-js");
@@ -11,8 +13,14 @@ const supabase = createClient(
     process.env.SUPABASE_KEY
 );
 
+const publicPath = path.join(__dirname, "public");
+
 app.use(express.json());
-app.use(express.static("public"));
+app.use(express.static(publicPath));
+
+app.get("/", (req, res) => {
+    res.sendFile(path.join(publicPath, "index.html"));
+});
 
 app.get("/api/apod", async (req, res) => {
     try {
